@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: "Annual reports, audit reports and policy documents of VIDIYAL CFSI — trust is built in the open.",
 };
 
-const YEARS = ["2025-26", "2024-25", "2023-24"];
+const YEARS = ["2025-26", "2024-25", "2023-24", "2017-18", "2016-17"];
 
 export default function TransparencyPage() {
   return (

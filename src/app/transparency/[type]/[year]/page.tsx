@@ -24,6 +24,16 @@ const REPORTS: Record<string, Record<string, { title: string; url: string; size:
       url: "https://drive.google.com/file/d/1y60EYUS82PwiJbmHVVwlFWZ6PMIWk2k0/view",
       size: "PDF",
     },
+    "2017-18": {
+      title: "Annual Report on 2017–2018",
+      url: "https://vidiyalngdo.org/download/Anuual%20Report%202017-18.pdf",
+      size: "PDF",
+    },
+    "2016-17": {
+      title: "Annual Report on 2016–2017",
+      url: "https://vidiyalngdo.org/download/Anuual%20Report%202016%20-17.pdf",
+      size: "PDF",
+    },
   },
   audit: {
     "2025-26": {
@@ -39,6 +49,16 @@ const REPORTS: Record<string, Record<string, { title: string; url: string; size:
     "2023-24": {
       title: "2023–24 Vidiyal Audit Report",
       url: "https://drive.google.com/file/d/1UvvI8KrP3ciLC82TdYx0ZFFBcaGtiuwE/view",
+      size: "PDF",
+    },
+    "2017-18": {
+      title: "Auditors statement on 2017–18",
+      url: "https://vidiyalngdo.org/download/Auditor%20statement%202017-18.pdf",
+      size: "PDF",
+    },
+    "2016-17": {
+      title: "Auditors statement on 2016–17",
+      url: "https://vidiyalngdo.org/download/Auditor%20statement%202016-17.pdf",
       size: "PDF",
     },
   },

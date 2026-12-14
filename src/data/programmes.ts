@@ -912,6 +912,334 @@ export const PROGRAMMES: Programme[] = [
     ],
     partners: ["Commonwealth of Learning", "IIT Kanpur"],
   },
+
+  /* ---------------- recovered from vidiyalngdo.org “Our Activities” ---------------- */
+  {
+    slug: "health",
+    title: "Health Development",
+    category: "Community Institutions",
+    tag: "Health · Community",
+    summary:
+      "Yoga and naturopathy camps, community health campaigns and safe drinking water — health as a pillar of rural development.",
+    hero: "/images/gallery/worldaidsday.gif",
+    heroCaption: "World AIDS Day awareness programme at the Rasingapuram head office",
+    stats: [
+      { value: "2008", label: "Yoga & Naturopathy camp" },
+      { value: "NIN", label: "Pune — funding partner" },
+    ],
+    intro:
+      "VIDIYAL treats health as inseparable from livelihoods. From naturopathy camps funded by the National Institute of Naturopathy, Pune, to AIDS-day awareness and maternal health sessions, community health work runs through every village we touch.",
+    sections: [
+      {
+        heading: "Yoga & Naturopathy camp (March 2008)",
+        body: [
+          "On 23–24 March 2008, VIDIYAL conducted a two-day Yoga and Naturopathy camp at the Rasingapuram training centre, funded by the National Institute of Naturopathy, Pune.",
+        ],
+        list: [
+          "Principles and practice of naturopathy",
+          "Basic body functions, organs and their functions",
+          "Basic human nutrition and balanced diet",
+          "Diet demonstration for nutritious cooking",
+          "Yogasanas with concept exploration via media",
+        ],
+      },
+      {
+        heading: "Community health campaigns",
+        body: [
+          "World AIDS Day is observed every year at the head office with resource persons addressing stigma and discrimination — the social barriers that keep people from treatment and care.",
+          "SHG meetings double as health touchpoints: anaemia screening, maternal care referrals and nature-cure tips travel fastest through the voice-mail network.",
+        ],
+      },
+    ],
+    facts: [
+      { k: "Camp", v: "Yoga & Naturopathy, 23–24 Mar 2008" },
+      { k: "Funder", v: "National Institute of Naturopathy, Pune" },
+      { k: "Annual", v: "World AIDS Day awareness" },
+    ],
+    gallery: [
+      { src: "/images/gallery/worldaidsday.gif", caption: "World AIDS Day at head office" },
+      { src: "/images/gallery/gm.gif", caption: "Women's health awareness in SHG meetings" },
+    ],
+    partners: ["National Institute of Naturopathy, Pune", "TNVHA"],
+  },
+  {
+    slug: "awareness",
+    title: "General Awareness",
+    category: "Community Institutions",
+    tag: "Awareness · Since 2006",
+    summary:
+      "World Women's Day, World AIDS Day and rights-based awareness campaigns — knowledge that changes behaviour in villages.",
+    hero: "/images/gallery/gm.gif",
+    heroCaption: "World Women's Day function organised by VIDIVELLI",
+    intro:
+      "General awareness is the quiet engine behind every VIDIYAL programme. Campaigns on women's rights, HIV/AIDS stigma and civic entitlements create the demand that our institutions then serve.",
+    sections: [
+      {
+        heading: "World Women's Day",
+        body: [
+          "VIDIVELLI — the SHG federation — celebrates World Women's Day with a public function. A handbill with a write-up on the importance of the day and women's issues is distributed to all participants, and women personalities of the location speak on contemporary issues.",
+        ],
+      },
+      {
+        heading: "World AIDS Day",
+        body: [
+          "VIDIYAL conducts World AIDS Day at its head office in Rasingapuram. Resource persons address how stigma and discrimination:",
+        ],
+        list: [
+          "Hamper efforts to prevent new HIV infections among vulnerable groups",
+          "Cause social rejection of people living with HIV, creating personal and economic stress",
+          "Compound fear through association with sex, drugs, illness and death",
+          "Affect rural women whose livelihoods and survival are under threat",
+          "Prevent access to treatment, care and other services",
+        ],
+      },
+    ],
+    facts: [
+      { k: "Partners", v: "VIDIVELLI · VIDIYAL head office" },
+      { k: "Reach", v: "SHG members and general public" },
+    ],
+    gallery: [
+      { src: "/images/gallery/gm.gif", caption: "World Women's Day celebration" },
+      { src: "/images/gallery/worldaidsday.gif", caption: "World AIDS Day awareness" },
+    ],
+  },
+  {
+    slug: "networking",
+    title: "Networking & NGO Capital Building",
+    category: "Community Institutions",
+    tag: "Networks · Since 1995",
+    summary:
+      "TNVHA, CNRI, RED, VANI and CANG — decades of district and national NGO networks that multiply VIDIYAL's reach.",
+    hero: "/images/g-tcf-exposure.jpg",
+    heroCaption: "Institutional exposure visit with partner organisations",
+    intro:
+      "VIDIYAL has never worked alone. Membership in district and national networks since 1995 has carried our programmes — and our people — into campaigns far larger than any single NGO could run.",
+    sections: [
+      {
+        heading: "Mental health & AIDS mainstreaming (TNVHA)",
+        body: [
+          "VIDIYAL has been a member of the Tamil Nadu Voluntary Health Association (TNVHA) network since 1995. As Theni District's district resource centre, VIDIYAL organised training programmes for mental health and AIDS mainstreaming from 2007 — 40 beneficiaries in the first round and another 40 in the second, all staff members of NGOs and CBOs.",
+        ],
+      },
+      {
+        heading: "CNRI district responsibility",
+        body: [
+          "In 2007, VIDIYAL was charged with being Theni District Convenor of NGOs by CNRI, a national network. We convened 10 NGOs and conducted Bharath Vikas Yathra to popularise central government schemes among NGOs and rural people — inaugurated on 23 February 2008 at the VIDIYAL head office.",
+        ],
+      },
+      {
+        heading: "Other networks",
+        body: [
+          "CANG — Campaigning against Negligence of Girl Child: VIDIYAL was identified as District Facilitation Centre for Theni (one of 7 districts in South Tamil Nadu) by DEEPS, Dharmapuri.",
+          "RED Network member since 2005 · VANI Network member since 2006.",
+        ],
+      },
+    ],
+    facts: [
+      { k: "TNVHA", v: "Member since 1995 · district resource centre" },
+      { k: "CNRI", v: "Theni District Convenor since 2007" },
+      { k: "RED", v: "Member since 2005" },
+      { k: "VANI", v: "Member since 2006" },
+    ],
+    partners: ["TNVHA", "CNRI", "RED Network", "VANI", "DEEPS"],
+  },
+  {
+    slug: "supports",
+    title: "Our Supporters",
+    category: "Community Institutions",
+    tag: "Gratitude · Since 1986",
+    summary:
+      "Funding partners, networks and technical supporters — the ecosystem that has carried VIDIYAL for four decades.",
+    hero: "/images/partner-nibm.png",
+    heroCaption: "Partners at the NIBM–COL MobiMOOC programme",
+    intro:
+      "We express heartfelt gratitude for the contributions of our supporters — and welcome the same support in the years ahead. Three pillars of support have sustained VIDIYAL since 1986.",
+    sections: [
+      {
+        heading: "Funding supporters",
+        body: [
+          "Government: NABARD Chennai · Magalir Thittam Theni · NIN Pune.",
+          "NGO: PEACE Trust, Dindigul.",
+          "Foreign: Commonwealth of Learning, Canada · Melenia, The Netherlands · Mrs Margaret Wyndorps of German Indian Society.",
+        ],
+      },
+      {
+        heading: "Networkers, co-NGOs and CBOs",
+        body: [
+          "VIDIVELLI Rasingapuram · Maithri Koduvilarpatti · Madurai Non-Formal Education Center (MNEC) · PREED Thirumangalam · TNVHA Chennai · DEEPS Dharmapuri · CNRI New Delhi · WET Trust Chellampatti · NESAM · Tamil Nadu · VANI New Delhi · IHN Chennai · SETWIN · Nilaottai.",
+        ],
+      },
+      {
+        heading: "Technical supporters",
+        body: [
+          "Arul Anandar College, Karumathur (Madurai district) · IIT Chennai · MSSRF Chennai.",
+        ],
+      },
+    ],
+    facts: [
+      { k: "Government", v: "NABARD · Magalir Thittam · NIN Pune" },
+      { k: "Foreign", v: "COL Canada · Melenia Netherlands" },
+      { k: "Technical", v: "Arul Anandar College · IIT Chennai · MSSRF" },
+    ],
+    partners: [
+      "NABARD",
+      "Commonwealth of Learning",
+      "PEACE Trust",
+      "TNVHA",
+      "CNRI",
+      "VANI",
+      "IIT Chennai",
+      "MSSRF",
+      "Arul Anandar College",
+    ],
+  },
+  {
+    slug: "egovernance",
+    title: "E-Governance & Social Capital",
+    category: "Digital Learning",
+    tag: "ICLIS · Since 2009",
+    summary:
+      "ICLIS eligibility software, legal voice mails and single-window access — blending computers and mobile phones for the rural poor.",
+    hero: "/images/gallery/ict_2.jpg",
+    heroCaption: "ICT and women's empowerment — blending e-governance with social capital",
+    intro:
+      "Government of India runs many development and welfare programmes, but asymmetry of information and high transaction costs keep the poorest from claiming them. VIDIYAL's answer: blend computers (for depth) with mobile phones (for last-mile reach).",
+    sections: [
+      {
+        heading: "ICLIS — the eligibility engine",
+        body: [
+          "Vidivelli Federation listed the most-needed government benefit schemes — agriculture, animal husbandry, education, health, employment — and developed software named ICLIS with Arul Anandar College to access information on different government schemes.",
+        ],
+        list: [
+          "Identify state and central schemes a household qualifies for",
+          "Download applications and register online for programmes",
+          "Reach SC/ST, differently-abled, women and agricultural labourers",
+          "Teleconferencing with district-level officials",
+        ],
+      },
+      {
+        heading: "Legal voice mails on mobile",
+        body: [
+          "To empower SHG members with awareness on legal affairs, VIDIYAL telecasts legal voice mails through mobile phones — one mobile phone per SHG, identifying a responsible person. Voice mails were recorded by SHG leaders and shared with other members, facilitating horizontal transfer of knowledge. Hearing, recording and conversation were monitored regularly, with feedback received.",
+          "Legal workshops with interaction with legal experts assessed the most-needed legal issues to be addressed.",
+        ],
+      },
+    ],
+    facts: [
+      { k: "Software", v: "ICLIS with Arul Anandar College" },
+      { k: "Channel", v: "Mobile phone voice mails" },
+      { k: "Project", v: "ICTD Women Centre (2009–10)" },
+    ],
+    gallery: [
+      { src: "/images/gallery/ict_2.jpg", caption: "ICT and women's empowerment" },
+      { src: "/images/gallery/icd_3.jpg", caption: "ICLIS demonstration" },
+      { src: "/images/g-kiosk.png", caption: "Touch-screen kiosk access" },
+    ],
+    partners: ["Arul Anandar College", "Commonwealth of Learning"],
+  },
+  {
+    slug: "vkc",
+    title: "Village Knowledge Centre Services",
+    category: "Digital Learning",
+    tag: "VKC · Ongoing",
+    summary:
+      "News, ICLIS, legal help, cattle care, agriculture, career guidance and emergency numbers — one desk, eight service streams.",
+    hero: "/images/gallery/V-K-C-staff-training.jpg",
+    heroCaption: "Village Knowledge Centre staff training",
+    intro:
+      "Village Knowledge Centres are the physical front door of VIDIYAL's digital work. Staff trained at the VKC deliver eight service streams that would otherwise require a trip to district headquarters.",
+    sections: [
+      {
+        heading: "Services offered through VKCs",
+        body: [
+          "Current information: news, weather, vegetable and market prices, bio-fertilizer and seed prices.",
+          "ICLIS: government programmes and schemes for children, students, senior citizens, women, SC/ST and the differently-abled — with application downloads and online registration.",
+          "Legal prosperity: legal awareness, online legal education, teleconferencing with judiciary and advocates, filing of applications, legal opinion.",
+          "Citizens Charter: Social Welfare Board details, officials and contact numbers across agriculture, fisheries, social welfare, tribal development and local self-government.",
+          "Cattle management: feeds, fodder, medical treatment, disease indicators and voice mail based on specific needs.",
+          "Health related: treatment details, local diseases, child and maternity care, district hospital contacts, teleconferencing and nature-cure tips.",
+          "Agricultural information: cultivation methods, disease control, irrigation, marketing, soil testing, organic cultivation and teleconferencing with agri-experts.",
+          "Educational and career: counselling, career guidance, employment exchange procedures, distance-learning links, model question papers and online admissions.",
+          "General: district official names and addresses, emergency numbers, hospital/police/fire services.",
+        ],
+      },
+    ],
+    facts: [
+      { k: "Staff", v: "Trained VKC personnel" },
+      { k: "Streams", v: "9 service categories" },
+      { k: "Access", v: "Free at the centre" },
+    ],
+    gallery: [
+      { src: "/images/gallery/V-K-C-staff-training.jpg", caption: "VKC staff training" },
+      { src: "/images/g-kiosk.png", caption: "Knowledge kiosk" },
+    ],
+    partners: ["Arul Anandar College", "IIT Kanpur"],
+  },
+  {
+    slug: "wabag",
+    title: "Community Meeting with WABAG",
+    category: "Community Institutions",
+    tag: "Partnership · Field visit",
+    summary:
+      "Joint community meetings with WABAG on water and sanitation — photos from the field partnership.",
+    hero: "/images/gallery/wabag-1.jpg",
+    heroCaption: "Community meeting with WABAG — field visit",
+    intro:
+      "VIDIYAL has hosted joint community meetings with WABAG, bringing corporate water-sector expertise into direct dialogue with SHG members and village committees. The meetings build shared ownership of local water infrastructure.",
+    sections: [
+      {
+        heading: "From the field",
+        body: [
+          "Four documented meetings cover the full arc of the partnership: arrival and introduction, working discussion with village groups, wide participation from women members, and wrap-up with commitments recorded.",
+          "The format mirrors VIDIYAL's standard practice — community first, technical second — so external partners hear directly from the people who will live with the results.",
+        ],
+      },
+    ],
+    facts: [
+      { k: "Partner", v: "WABAG" },
+      { k: "Format", v: "Community meeting · field visit" },
+      { k: "Focus", v: "Water & sanitation" },
+    ],
+    gallery: [
+      { src: "/images/gallery/wabag-1.jpg", caption: "Field visit — arrival" },
+      { src: "/images/gallery/wabag-2.jpg", caption: "Discussion with village groups" },
+      { src: "/images/gallery/wabag-3.jpg", caption: "Wide participation" },
+      { src: "/images/gallery/wabag-4.jpg", caption: "Wrap-up and commitments" },
+    ],
+    partners: ["WABAG"],
+  },
+  {
+    slug: "gender",
+    title: "Gender Training",
+    category: "Community Institutions",
+    tag: "Training · Ongoing",
+    summary:
+      "Role plays, group activities and discussion — gender sensitisation that reshapes how SHGs and FPCs work.",
+    hero: "/images/gallery/Gender--training-1.jpg",
+    heroCaption: "Gender training session — introduction",
+    intro:
+      "Gender training is woven into VIDIYAL's capacity building for SHG leaders, FPO shareholders and field staff. Sessions use role play and group activity so that abstract power relations become visible — and changeable — in the room.",
+    sections: [
+      {
+        heading: "How the training runs",
+        body: [
+          "Five documented sessions cover introduction, group activity, role play, open discussion and closing — a progression that moves participants from awareness to personal commitment.",
+          "Themes include decision-making inside households, leadership in producer companies, and the specific barriers women face when accessing credit, markets and government schemes.",
+        ],
+      },
+    ],
+    facts: [
+      { k: "Method", v: "Role play · group activity · discussion" },
+      { k: "Audience", v: "SHG leaders · FPO shareholders · staff" },
+    ],
+    gallery: [
+      { src: "/images/gallery/Gender--training-1.jpg", caption: "Session introduction" },
+      { src: "/images/gallery/Gender-Training-2.jpg", caption: "Group activity" },
+      { src: "/images/gallery/Gender-Training-3.jpg", caption: "Role play" },
+      { src: "/images/gallery/Gender-Training-4.jpg", caption: "Group discussion" },
+      { src: "/images/gallery/Gender-Training-5.jpg", caption: "Closing" },
+    ],
+  },
 ];
 
 export function getProgramme(slug: string): Programme | undefined {
