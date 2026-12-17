@@ -31,7 +31,7 @@ const SOCIALS = [
   { href: "https://facebook.com/vidiyalngdo.theni", label: "Facebook", Icon: IconFacebook },
   { href: "https://www.linkedin.com/in/vidiyal-cfsi", label: "LinkedIn", Icon: IconLinkedin },
   { href: "https://www.youtube.com/@vidiyal386CFSI", label: "YouTube", Icon: IconYoutube },
-  { href: "https://wa.me/919442996276", label: "WhatsApp", Icon: IconWhatsapp },
+  { href: "https://wa.me/919442996278", label: "WhatsApp", Icon: IconWhatsapp },
 ];
 
 const BADGES = ["Reg. No. 3/86", "12A & 80G", "FCRA", "CSR00023095", "NGO Darpan"];
@@ -97,7 +97,6 @@ export default function Footer() {
             <li>
               <IconPhone />
               <span>
-                <a href="tel:+919442996276">+91 94429 96276</a> ·{" "}
                 <a href="tel:+919442996278">+91 94429 96278</a>
               </span>
             </li>

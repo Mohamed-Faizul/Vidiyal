@@ -154,8 +154,8 @@ export default function DonatePage() {
             <a href="mailto:vidiyalcso@gmail.com?subject=Partnership%20enquiry" className="btn btn-green">
               <IconMail size={15} /> Partner with us
             </a>
-            <a href="tel:+919442996276" className="btn btn-outline">
-              <IconPhone size={15} /> +91 94429 96276
+            <a href="tel:+919442996278" className="btn btn-outline">
+              <IconPhone size={15} /> +91 94429 96278
             </a>
           </div>
         </Reveal>

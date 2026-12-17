@@ -41,7 +41,7 @@ export default async function ProgrammePage({ params }: { params: Promise<Params
       <div className="container pd-hero">
         <Reveal>
           <figure className="pd-hero-figure">
-            <SmartImage src={p.hero} alt={p.heroCaption} ratio="21 / 9" priority />
+            <SmartImage src={p.hero} alt={p.heroCaption} ratio="16 / 9" priority />
             <figcaption>{p.heroCaption}</figcaption>
           </figure>
         </Reveal>

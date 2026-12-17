@@ -55,9 +55,7 @@ export default function ContactPage() {
               </span>
               <div>
                 <strong>Phone</strong>
-                <a href="tel:+919442996276">+91 94429 96276</a> (Secretary)
-                <br />
-                <a href="tel:+919442996278">+91 94429 96278</a> (Founder)
+                <a href="tel:+919442996278">+91 94429 96278</a> (Founder &amp; Secretary)
               </div>
             </li>
             <li>

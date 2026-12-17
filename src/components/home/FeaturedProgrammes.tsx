@@ -6,6 +6,7 @@ import { IconArrow } from "../Icons";
 type Program = {
   tag: string;
   tone?: "green" | "gold" | "purple";
+  special?: boolean;
   title: string;
   desc: string;
   img: string;
@@ -26,6 +27,7 @@ const PROGRAMS: Program[] = [
   {
     tag: "KVB CSR",
     tone: "gold",
+    special: true,
     title: "Climate Resilient Dry Land Agriculture — Scale-up",
     desc: "Nano farm ponds, biogas units, azolla and bund stabilisation across 8 villages of Kattangudi and Sempatti with Karur Vysya Bank CSR.",
     img: "/images/prog-kvb.jpg",
@@ -88,8 +90,13 @@ export default function FeaturedProgrammes() {
 
         <div className="prog-grid">
           {PROGRAMS.map((p, i) => (
-            <Reveal className="prog-card" delay={(i % 3) * 100} key={p.title}>
+            <Reveal
+              className={`prog-card${p.special ? " is-special" : ""}`}
+              delay={(i % 3) * 100}
+              key={p.title}
+            >
               <Link href={p.href} className="prog-link" aria-label={p.title}>
+                {p.special && <span className="special-star">★ Special</span>}
                 <SmartImage src={p.img} alt={p.alt} ratio="16 / 10" className="prog-media" />
                 <div className="prog-body">
                   <span className={`pill pill-${p.tone ?? "green"}`}>{p.tag}</span>

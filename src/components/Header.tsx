@@ -127,7 +127,7 @@ const SOCIALS = [
   { href: "https://facebook.com/vidiyalngdo.theni", label: "Facebook", Icon: IconFacebook },
   { href: "https://www.linkedin.com/in/vidiyal-cfsi", label: "LinkedIn", Icon: IconLinkedin },
   { href: "https://www.youtube.com/@vidiyal386CFSI", label: "YouTube", Icon: IconYoutube },
-  { href: "https://wa.me/919442996276", label: "WhatsApp", Icon: IconWhatsapp },
+  { href: "https://wa.me/919442996278", label: "WhatsApp", Icon: IconWhatsapp },
 ];
 
 export default function Header() {
@@ -136,6 +136,12 @@ export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [accIdx, setAccIdx] = useState(-1);
   const [lang, setLang] = useState<"en" | "ta">("en");
+  const [dropClosed, setDropClosed] = useState(false);
+  // close dropdown after selecting an option: blur removes :focus-within (which would re-open it)
+  const closeDrop = (e: MouseEvent<HTMLAnchorElement>) => {
+    setDropClosed(true);
+    e.currentTarget.blur();
+  };
 
   useEffect(() => {
     const onScroll = () => setStuck(window.scrollY > 12);
@@ -185,9 +191,6 @@ export default function Header() {
           <div className="tb-left">
             <a href="mailto:vidiyalcso@gmail.com" className="tb-item">
               <IconMail /> vidiyalcso@gmail.com
-            </a>
-            <a href="tel:+919442996276" className="tb-item tb-phone">
-              <IconPhone /> +91 94429 96276
             </a>
             <a href="tel:+919442996278" className="tb-item tb-phone">
               <IconPhone /> +91 94429 96278
@@ -249,9 +252,11 @@ export default function Header() {
                     key={item.label}
                     className={`nav-item ${hasMega ? "has-mega" : hasDrop ? "has-drop" : ""} ${
                       isActive(item.href) ? "active" : ""
-                    }`}
+                    } ${dropClosed ? "drop-closed" : ""}`}
+                    onMouseLeave={() => setDropClosed(false)}
+                    onMouseEnter={() => setDropClosed(false)}
                   >
-                    <Link href={item.href} className="nav-link">
+                    <Link href={item.href} className="nav-link" onClick={closeDrop}>
                       {item.label}
                       {(hasDrop || hasMega) && <IconChevron className="caret" size={13} />}
                     </Link>
@@ -263,6 +268,7 @@ export default function Header() {
                             key={s.href}
                             href={s.href}
                             className="dd-item"
+                            onClick={closeDrop}
                             style={{ ["--i" as string]: i } as CSSProperties}
                           >
                             <span className="dd-dot" aria-hidden="true" />
@@ -282,6 +288,7 @@ export default function Header() {
                                 key={s.href}
                                 href={s.href}
                                 className="dd-item"
+                                onClick={closeDrop}
                                 style={{ ["--i" as string]: i } as CSSProperties}
                               >
                                 <span className="dd-dot" aria-hidden="true" />
@@ -293,6 +300,7 @@ export default function Header() {
                         <Link
                           href="/transparency/cpp-posh"
                           className="dd-item dd-sep"
+                          onClick={closeDrop}
                           style={{ ["--i" as string]: 2 } as CSSProperties}
                         >
                           <span className="dd-dot" aria-hidden="true" />
@@ -312,6 +320,7 @@ export default function Header() {
                                   key={l.href}
                                   href={l.href}
                                   className="mega-item"
+                                  onClick={closeDrop}
                                   style={{ ["--i" as string]: i + ci * 2 } as CSSProperties}
                                 >
                                   <span className="dd-dot" aria-hidden="true" />
@@ -320,7 +329,7 @@ export default function Header() {
                               ))}
                             </div>
                           ))}
-                          <Link href="/work/undp-sgp" className="mega-feature">
+                          <Link href="/work/undp-sgp" className="mega-feature" onClick={closeDrop}>
                             <span className="img-frame mf-frame">
                               <img
                                 src="/images/prog-undp.jpg"
@@ -440,7 +449,7 @@ export default function Header() {
               <IconStar size={14} /> Donate Now
             </Link>
             <div className="mn-meta">
-              vidiyalcso@gmail.com · +91 94429 96276
+              vidiyalcso@gmail.com · +91 94429 96278
               <br />
               Rasingapuram, Theni District, Tamil Nadu
             </div>

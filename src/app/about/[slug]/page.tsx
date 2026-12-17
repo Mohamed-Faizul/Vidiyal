@@ -256,9 +256,6 @@ function TeamContent() {
             Heads the day-to-day functioning of VIDIYAL CFSI — steering field programmes, partnerships and
             compliance from the Rasingapuram office.
           </p>
-          <a href="tel:+919442996276" className="tc-contact">
-            +91 94429 96276
-          </a>
         </Reveal>
       </div>
 
@@ -280,10 +277,11 @@ function TeamContent() {
 
 function RegistrationsContent() {
   const regs = [
-    { k: "Registered Society", v: "No. 3/86 dt. 27.01.1986 — Tamil Nadu", n: "Reg. No. 3/86" },
-    { k: "12A & 80G", v: "C.No. 464/109/94-95, Sl.No. 11/95-96", n: "Tax exempt" },
-    { k: "FCRA", v: "Registration No. 075940385", n: "Foreign contributions" },
-    { k: "CSR Registration", v: "CSR00023095 (CSR1 registered NGO)", n: "CSR" },
+    { k: "Legal status", v: "Registered Society, No. 3/86 dt. 27.01.1986", n: "Reg. No. 3/86" },
+    { k: "12A (Sec. 12AB)", v: "AAAAV2170R25CH01 · AY 2027-28 to 2036-37", n: "Tax exempt" },
+    { k: "80G (Sec. 80G(5))", v: "AAAAV2170R25CH01 · AY 2027-28 to 2031-32", n: "Tax exempt" },
+    { k: "FCRA", v: "075940385", n: "Foreign contributions" },
+    { k: "CSR Registration", v: "CSR00023095", n: "CSR" },
     { k: "NGO Darpan (NITI Aayog)", v: "TN/2017/0165898", n: "Darpan ID" },
     { k: "PAN", v: "AAAAV2170R", n: "Permanent account" },
   ];

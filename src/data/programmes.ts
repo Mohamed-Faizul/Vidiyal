@@ -306,8 +306,8 @@ export const PROGRAMMES: Programme[] = [
     tag: "FPO · Since 26 Jun 2020",
     summary:
       "1,200 shareholders growing fruit and vegetables on value chains — with over ₹70 lakh converged from government schemes for 249 farmers.",
-    hero: "/images/prog-l3f.jpg",
-    heroCaption: "5th annual general meeting of Salamalai Horticulture Development Farmers Producer Company",
+    hero: "/images/sal-agm.jpg",
+    heroCaption: "Annual general meeting of Salamalai Horticulture Development Farmers Producer Company",
     logo: "/images/logo-salamalai.jpg",
     stats: [
       { value: "1,200", label: "shareholders" },
@@ -337,9 +337,10 @@ export const PROGRAMMES: Programme[] = [
       { k: "Capital", v: "Paid-up ₹5 lakh · Authorised ₹15 lakh" },
     ],
     gallery: [
-      { src: "/images/prog-l3f.jpg", caption: "Annual general meeting, Ammapatti" },
-      { src: "/images/g-water-plant.jpg", caption: "Community water treatment facility" },
-      { src: "/images/g-mal-gi.jpg", caption: "GI Mahautsav at MABIF, Madurai" },
+      { src: "/images/sal-agm.jpg", caption: "Annual general meeting of the FPCL" },
+      { src: "/images/sal-share-cert.jpg", caption: "Share certificates distributed to shareholders" },
+      { src: "/images/sal-water-plant.jpg", caption: "Community water treatment plant visit" },
+      { src: "/images/sal-sericulture.jpg", caption: "Sericulture support — kits distributed to members" },
     ],
     partners: ["NABARD", "KVK Aruppukottai"],
   },
@@ -371,7 +372,7 @@ export const PROGRAMMES: Programme[] = [
           "20 KCC livestock applications and ₹6.40 lakhs disbursed to 10 shareholders",
           "Ready-to-eat millet products — pongal, sambar mix and snacks",
           "Turnover: ₹18.34 lakh (FY 22-23) → ₹39.68 lakh (FY 23-24)",
-          "FSSAI licensed · Startup India · UDYAM registered · MSME ZED certified",
+          "Startup India · UDYAM registered · MSME ZED certified",
         ],
       },
       {
@@ -385,10 +386,11 @@ export const PROGRAMMES: Programme[] = [
       { k: "Registered", v: "04.01.2022" },
       { k: "Office", v: "Pulikuthi – 625524, Theni Dt." },
       { k: "Members", v: "500 (201 landless · 296 farmers)" },
-      { k: "FSSAI", v: "22423227000072" },
     ],
     gallery: [
-      { src: "/images/mal.jpg", caption: "AGM with member awards" },
+      // { src: "/images/mal.jpg", caption: "AGM with member awards" },
+      { src: "/images/mal-agm2.jpg", caption: "AGM — women shareholders on stage" },
+      { src: "/images/mal-agm3.jpg", caption: "AGM — full house of member farmers" },
       { src: "/images/g-mal-kcc.jpg", caption: "Kisan Credit Card camp for shareholders" },
       { src: "/images/g-mal-gi.jpg", caption: "GI Mahautsav at MABIF, Madurai" },
     ],
@@ -436,7 +438,6 @@ export const PROGRAMMES: Programme[] = [
     gallery: [
       { src: "/images/prog-tcf.jpg", caption: "FPC member training session" },
       { src: "/images/g-tcf-exposure.jpg", caption: "Institutional exposure and networking visit" },
-      { src: "/images/g-mal-kcc.jpg", caption: "KCC camp facilitated for member FPOs" },
     ],
     partners: ["NABARD", "EDII Periyakulam", "IIT Kanpur", "Commonwealth of Learning"],
   },
@@ -449,8 +450,8 @@ export const PROGRAMMES: Programme[] = [
     tag: "UNDP · GEF SGP · 2024–26",
     summary:
       "608.7 ha of degraded dryland restored in Virudhunagar — 1,315 farmers benefited and ₹1.22 Cr mobilised with 68% co-financing from partners.",
-    hero: "/images/watershed.jpg",
-    heroCaption: "Land restoration and agroforestry nursery work under the climate-resilient project",
+    hero: "/images/undp-prosopis.jpg",
+    heroCaption: "Reduction in Prosopis juliflora coverage — 50 ha restored under the climate-resilient project",
     stats: [
       { value: "608.7 ha", label: "land restored (target 600)" },
       { value: "1,315", label: "farmers benefited" },
@@ -488,8 +489,8 @@ export const PROGRAMMES: Programme[] = [
       { k: "Implementer", v: "VIDIYAL CFSI with UNDP GEF SGP" },
     ],
     gallery: [
-      { src: "/images/watershed.jpg", caption: "Bunding and nursery raising in the project area" },
-      { src: "/images/g-undp-prosopis.jpg", caption: "Reduction in Prosopis juliflora coverage" },
+      { src: "/images/undp-prosopis.jpg", caption: "Reduction in Prosopis juliflora coverage" },
+      { src: "/images/undp-soil.jpg", caption: "Soil erosion mitigation works" },
       { src: "/images/g-undp-fencing.jpg", caption: "Bio fencing establishment" },
       { src: "/images/g-undp-stake.jpg", caption: "Stakeholder engagement with farmers and panchayats" },
     ],
@@ -589,7 +590,8 @@ export const PROGRAMMES: Programme[] = [
     ],
     gallery: [
       { src: "/images/watershed.jpg", caption: "Field bunds and nursery under the programme" },
-      { src: "/images/g-seed.jpg", caption: "Seed production technology training" },
+      { src: "/images/watershed-4.jpg", caption: "NABARD watershed field works" },
+      { src: "/images/watershed-5.jpg", caption: "T. Meenatchipuram watershed project area — 930.90 ha" },
     ],
     partners: ["NABARD"],
   },
@@ -600,8 +602,8 @@ export const PROGRAMMES: Programme[] = [
     tag: "Community enterprise · Since 2008",
     summary:
       "Built on ₹4,000 SHG share capital per group — a self-sustaining social enterprise that cuts water-borne disease in village after village.",
-    hero: "/images/g-water-plant.jpg",
-    heroCaption: "Community water treatment plant supported under the KVB CSR phase",
+    hero: "/images/water-plant-1.jpg",
+    heroCaption: "Community water treatment plant — demonstration for villagers",
     stats: [
       { value: "2008", label: "first plant built" },
       { value: "₹4,000", label: "share capital per SHG" },
@@ -629,8 +631,9 @@ export const PROGRAMMES: Programme[] = [
       { k: "Partners", v: "VIDIVELLI, ANARDE Foundation, KVB CSR" },
     ],
     gallery: [
-      { src: "/images/g-water-plant.jpg", caption: "Community water treatment facility" },
-      { src: "/images/g-strengthen.jpg", caption: "Community meeting on plant management" },
+      { src: "/images/water-plant-1.jpg", caption: "Water treatment plant — demonstration for villagers" },
+      { src: "/images/water-plant-2.jpg", caption: "Community group at the purification plant" },
+      { src: "/images/water-plant-3.jpg", caption: "Awareness session on safe drinking water" },
     ],
     partners: ["ANARDE Foundation", "Karur Vysya Bank CSR", "VIDIVELLI"],
   },
@@ -722,9 +725,9 @@ export const PROGRAMMES: Programme[] = [
     ],
     gallery: [
       { src: "/images/banner-1.jpg", caption: "District-level upscaling meeting with COL" },
-      { src: "/images/g-l3f.jpg", caption: "L3F in action with farmer groups" },
+      { src: "/images/l3f-apcob.jpg", caption: "APCOB Bankers exposure to learn L3F" },
       { src: "/images/g-l3f-conf.jpg", caption: "L3F conference at Bodi" },
-      { src: "/images/banner-3.jpg", caption: "Credit proposals — goats, women and mobile phones" },
+      { src: "/images/l3f-isha.jpg", caption: "L3F training to ISHA volunteers" },
     ],
     partners: ["Commonwealth of Learning", "IFFCO Kisan Sanchar", "TANUVAS", "IIT Kanpur", "NABARD"],
   },
@@ -907,8 +910,8 @@ export const PROGRAMMES: Programme[] = [
     ],
     gallery: [
       { src: "/images/g-kiosk.png", caption: "Touch-screen kiosk for e-governance access" },
-      { src: "/images/g-l3f.jpg", caption: "Digital learning in the field" },
-      { src: "/images/g-mobi-corp.jpg", caption: "Mobile-based training sessions" },
+      { src: "/images/gallery/ict_2.jpg", caption: "ICT and women's empowerment" },
+      { src: "/images/gallery/icd_3.jpg", caption: "ICLIS software demo for government schemes" },
     ],
     partners: ["Commonwealth of Learning", "IIT Kanpur"],
   },
